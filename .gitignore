@@ -1,0 +1,16 @@
+build/
+build_*/
+ivf/
+*.o
+*.a
+*.so
+*.fsaq
+*.fvecs
+*.ivecs
+*.fbin
+*.ibin
+*.u32bin
+__pycache__/
+
+*.bandq
+build-*/
